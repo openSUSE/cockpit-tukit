@@ -16,174 +16,179 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Cockpit manifest2po\n"
+"X-Generator: Weblate 2026.12.2\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-04-30 13:20+0100\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-25 18:48+0000\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <https://l10n.opensuse.org/projects/cockpit/cockpit-"
+"tukit/lv/>\n"
 "Language: lv\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
 
 #: src/components/SnapshotItem.tsx:167
 msgid "Activate and Reboot"
-msgstr ""
+msgstr "Aktivizēt un pārstartēt"
 
 #: src/components/SnapshotItem.tsx:118
 msgid "Activate without Reboot"
-msgstr ""
+msgstr "Aktivizēt bez pārstartēšanas"
 
 #: src/components/SnapshotItem.tsx:90 src/components/SnapshotItem.tsx:93
 msgid "Activating..."
-msgstr ""
+msgstr "Aktivizē…"
 
 #: src/components/SnapshotItem.tsx:152
 msgid "Active"
-msgstr ""
+msgstr "Aktīvs"
 
 #: src/app.tsx:153 src/app.tsx:213
 msgid "Administrative access is required to access updates and snapshots."
 msgstr ""
+"Lai piekļūtu atjauninājumiem un momentuzņēmumiem, nepieciešama "
+"administratīvā piekļuve."
 
 #: src/components/UpdatesItem.tsx:297
 msgid "Available updates ($0)"
-msgstr ""
+msgstr "Pieejamie atjauninājumi ($0)"
 
 #: src/components/UpdatesPanel.tsx:184
 msgid "Check for Updates"
-msgstr ""
+msgstr "Pārbaudīt atjauninājumus"
 
 #: src/components/UpdatesPanel.tsx:134
 msgid "Checking for updates..."
-msgstr ""
+msgstr "Pārbauda atjauninājumus…"
 
 #: org.cockpit-project.tukit.metainfo.xml:6
 msgid "Cockpit module for Transactional Update"
-msgstr ""
+msgstr "Cockpit modulis transakcionāliem atjauninājumiem"
 
 #: org.cockpit-project.tukit.metainfo.xml:8
 msgid "Cockpit module for Transactional Update."
-msgstr ""
+msgstr "Cockpit modulis transakcionāliem atjauninājumiem."
 
 #: src/app.tsx:198
 msgid "Current system is not transactional"
-msgstr ""
+msgstr "Pašreizējā sistēma nav transakcionāla"
 
 #: src/components/SnapshotItem.tsx:155
 msgid "Default"
-msgstr ""
+msgstr "Noklusējuma"
 
 #: src/components/UpdatesPanel.tsx:148
 msgid "Error checking for updates: $0"
-msgstr ""
+msgstr "Pārbaudot atjauninājumus, radās kļūda: $0"
 
 #: src/components/UpdatesItem.tsx:237
 msgid "Error installing updates: command exited with code $0"
-msgstr ""
+msgstr "Instalējot atjauninājumus, radās kļūda: komanda beidzās ar kodu $0"
 
 #: src/app.tsx:168
 msgid "Fetching snapshots..."
-msgstr ""
+msgstr "Iegūst momentuzņēmumus…"
 
 #: src/components/UpdatesItem.tsx:209
 msgid "Installing updates..."
-msgstr ""
+msgstr "Instalē atjauninājumus…"
 
 #: src/components/UpdatesPanel.tsx:169
 msgid "Last Checked: $0"
-msgstr ""
+msgstr "Pēdējā pārbaude: $0"
 
 #: src/app.tsx:109
 msgid "Loading..."
-msgstr ""
+msgstr "Ielādē…"
 
 #: src/components/UpdatesItem.tsx:132
 msgid "New Version"
-msgstr ""
+msgstr "Jaunā versija"
 
 #: src/components/StatusPanel.tsx:89
 msgid "New snapshot #$1 available: $0"
-msgstr ""
+msgstr "Pieejams jauns momentuzņēmums #$1: $0"
 
 #: src/components/UpdatesItem.tsx:137
 msgid "Old Version"
-msgstr ""
+msgstr "Vecā versija"
 
 #: src/app.tsx:202
 msgid ""
 "Only systems managed by transactional-update are supported, please use "
 "cockpit-packagekit instead"
 msgstr ""
+"Tiek atbalstītas tikai ar transactional-update pārvaldītas sistēmas, tāpēc "
+"lietojiet cockpit-packagekit"
 
 #: src/app.tsx:129
 msgid "Please ensure package tukitd is installed."
-msgstr ""
+msgstr "Pārliecinieties, ka ir instalēta pakotne tukitd."
 
 #: src/components/SnapshotItem.tsx:179
 msgid "Rollback and Reboot"
-msgstr ""
+msgstr "Atritināt un pārstartēt"
 
 #: src/components/SnapshotItem.tsx:105
 msgid "Rollback without Reboot"
-msgstr ""
+msgstr "Atritināt bez pārstartēšanas"
 
 #: src/components/SnapshotItem.tsx:84 src/components/SnapshotItem.tsx:87
 msgid "Rolling back..."
-msgstr ""
+msgstr "Atritina…"
 
 #: src/components/StatusPanel.tsx:99
 msgid "Security updates available"
-msgstr ""
+msgstr "Pieejami drošības atjauninājumi"
 
 #: src/app.tsx:242
 msgid "Snapshots & Updates"
-msgstr ""
+msgstr "Momentuzņēmumi un atjauninājumi"
 
 #: src/index.html:20 src/manifest.json:0
 msgid "Software Updates"
-msgstr ""
+msgstr "Programmatūras atjauninājumi"
 
 #: src/components/StatusPanel.tsx:130
 msgid "Status"
-msgstr ""
+msgstr "Statuss"
 
 #: src/components/StatusPanel.tsx:112
 msgid "System is up to date"
-msgstr ""
+msgstr "Sistēma ir atjaunināta"
 
 #: src/manifest.json:0 org.cockpit-project.tukit.metainfo.xml:5
 msgid "Transactional Update"
-msgstr ""
+msgstr "Transakcionālie atjauninājumi"
 
 #: src/app.tsx:126
 msgid "Transactional update service not installed"
-msgstr ""
+msgstr "Transakcionālo atjauninājumu pakalpojums nav instalēts"
 
 #: src/app.tsx:138
 msgid "Transactional update service not running"
-msgstr ""
+msgstr "Transakcionālo atjauninājumu pakalpojums nedarbojas"
 
 #: src/components/UpdatesItem.tsx:78 src/components/UpdatesItem.tsx:81
 msgid "Update Details"
-msgstr ""
+msgstr "Atjauninājumu informācija"
 
 #: src/components/UpdatesItem.tsx:309
 msgid "Update and Reboot"
-msgstr ""
+msgstr "Atjaunināt un pārstartēt"
 
 #: src/components/UpdatesItem.tsx:346
 msgid "Update without Reboot"
-msgstr ""
+msgstr "Atjaunināt bez pārstartēšanas"
 
 #: src/components/UpdatesPanel.tsx:162
 msgid "Updates"
-msgstr ""
+msgstr "Atjauninājumi"
 
 #: src/components/StatusPanel.tsx:100
 msgid "Updates available"
-msgstr ""
+msgstr "Pieejami atjauninājumi"
 
 #: src/app.tsx:142
 msgid "more details"
-msgstr ""
+msgstr "sīkāka informācija"
